@@ -437,6 +437,38 @@
       display: block;
     }
 
+    /* Highlighted Separate Reception Card */
+    .reception-highlight {
+      position: relative;
+      background: linear-gradient(160deg, #244437 0%, #1B352A 58%, #2E5242 100%);
+      border: 2.5px solid var(--gold);
+      border-radius: 26px;
+      padding: 1.5rem 1.25rem;
+      color: #FCF9F2;
+      box-shadow: 0 22px 44px -14px rgba(27, 53, 42, 0.55), inset 0 0 0 5px rgba(252, 249, 242, 0.1), inset 0 0 0 6.5px rgba(198, 158, 70, 0.55);
+      overflow: hidden;
+    }
+    .reception-img-wrap {
+      border-radius: 18px;
+      overflow: hidden;
+      border: 2px solid rgba(232, 206, 130, 0.8);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+      margin-bottom: 1.15rem;
+    }
+    .reception-img-wrap img {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      display: block;
+    }
+    .reception-date-box {
+      background: rgba(252, 249, 242, 0.11);
+      border: 1px solid rgba(232, 206, 130, 0.55);
+      border-radius: 16px;
+      padding: 0.75rem 0.9rem;
+      margin: 0.85rem 0 1rem;
+    }
+
     /* Buttons */
     .btn-sage {
       background: linear-gradient(135deg, #244437 0%, #3C6653 100%);
@@ -725,7 +757,6 @@
           <h2 class="font-royal mb-1" style="color: var(--sage-deep); font-size: 1.65rem;">यश</h2>
           <p class="small mb-0" style="color: var(--ink-muted); font-size: 0.8rem; line-height: 1.55;">
             (सुपौत्र श्रीमती सावित्री - श्री पुरुषोत्तम जी अवस्थी)<br />
-            (सुदौहित्र श्रीमती कौशल्या देवी - श्री रामाकिशन जी दवे)<br />
             (सुपुत्र श्रीमती प्रमिला अवस्थी - श्री सचिनकुमार जी अवस्थी)
           </p>
         </div>
@@ -801,7 +832,7 @@
           <span class="timeline-dot"></span>
           <div class="event-art-card">
             <div class="event-art-frame">
-              <img src="images/001.png" alt="पाट बिठाना" />
+              <img src="images/001.jpg" alt="पाट बिठाना" />
             </div>
             <div class="p-3">
               <span class="badge rounded-pill mb-2" style="background: var(--sage-tint); color: var(--sage-deep); border: 1px solid rgba(198, 158, 70, 0.45);">
@@ -820,7 +851,7 @@
           <span class="timeline-dot"></span>
           <div class="event-art-card">
             <div class="event-art-frame">
-              <img src="images/002.png" alt="गृहशान्ति" />
+              <img src="images/002.jpg" alt="गृहशान्ति" />
             </div>
             <div class="p-3">
               <span class="badge rounded-pill mb-2" style="background: var(--sage-tint); color: var(--sage-deep); border: 1px solid rgba(198, 158, 70, 0.45);">
@@ -839,7 +870,7 @@
           <span class="timeline-dot"></span>
           <div class="event-art-card">
             <div class="event-art-frame">
-              <img src="images/003.png" alt="महिला संगीत" />
+              <img src="images/003.jpg" alt="महिला संगीत" />
             </div>
             <div class="p-3">
               <span class="badge rounded-pill mb-2" style="background: var(--sage-tint); color: var(--sage-deep); border: 1px solid rgba(198, 158, 70, 0.45);">
@@ -858,7 +889,7 @@
           <span class="timeline-dot"></span>
           <div class="event-art-card">
             <div class="event-art-frame">
-              <img src="images/004.png" alt="बारात निकासी" />
+              <img src="images/004.jpg" alt="बारात निकासी" />
             </div>
             <div class="p-3">
               <span class="badge rounded-pill mb-2" style="background: var(--sage-tint); color: var(--sage-deep); border: 1px solid rgba(198, 158, 70, 0.45);">
@@ -877,7 +908,7 @@
           <span class="timeline-dot"></span>
           <div class="event-art-card">
             <div class="event-art-frame">
-              <img src="images/005.png" alt="पाणिग्रहण संस्कार" />
+              <img src="images/005.jpg" alt="पाणिग्रहण संस्कार" />
             </div>
             <div class="p-3">
               <span class="badge rounded-pill mb-2" style="background: var(--sage-tint); color: var(--sage-deep); border: 1px solid rgba(198, 158, 70, 0.45);">
@@ -894,24 +925,57 @@
           </div>
         </div>
 
-        <!-- 6. आशीर्वाद समारोह एवं प्रीतिभोज -->
-        <div class="timeline-item mb-2 reveal-up">
-          <span class="timeline-dot"></span>
-          <div class="event-art-card">
-            <div class="event-art-frame">
-              <img src="images/006.png" alt="आशीर्वाद समारोह एवं प्रीतिभोज" />
-            </div>
-            <div class="p-3">
-              <span class="badge rounded-pill mb-2" style="background: var(--sage-tint); color: var(--sage-deep); border: 1px solid rgba(198, 158, 70, 0.45);">
-                मंगलवार, 26 जनवरी 2027 • सायं 6:15 बजे से आपके आगमन तक
-              </span>
-              <h3 class="font-royal h5 mb-1" style="color: var(--sage-deep);">आशीर्वाद समारोह एवं प्रीतिभोज</h3>
-              <p class="small mb-0" style="color: var(--ink-muted);">
-                <i data-lucide="map-pin" style="width:14px;height:14px;" class="me-1"></i>विजय सूरीश्वर जी जैन मन्दिर, मानपुरा भाकरी (पाली)
-              </p>
-            </div>
+
+      </div>
+    </section>
+
+    <!-- 4B. FEATURED SEPARATE RECEPTION SECTION -->
+    <section class="px-3 py-4 reveal-up" id="reception-section">
+      <div class="reception-highlight text-center">
+        <span class="corner-ornament c-tl" style="border-color: #E8CE82;"></span>
+        <span class="corner-ornament c-tr" style="border-color: #E8CE82;"></span>
+        <span class="corner-ornament c-bl" style="border-color: #E8CE82;"></span>
+        <span class="corner-ornament c-br" style="border-color: #E8CE82;"></span>
+
+        <div class="d-inline-block rounded-pill px-3 py-1 mb-2 fw-bold"
+             style="background: linear-gradient(135deg, #E8CE82 0%, #C69E46 100%); color: #1B352A; font-size: 0.72rem; letter-spacing: 0.16em;">
+          ✨ SPECIAL INVITATION • RECEPTION ✨
+        </div>
+
+        <h2 class="font-royal mb-2" style="font-size: 1.95rem; color: #FFF7E2; text-shadow: 0 2px 12px rgba(0,0,0,0.35);">
+          आशीर्वाद समारोह<br />एवं प्रीतिभोज
+        </h2>
+
+        <div class="gold-divider my-2">
+          <span class="line"></span><span class="diamond" style="background: #E8CE82;"></span><span class="line"></span>
+        </div>
+
+        <div class="reception-img-wrap">
+          <img src="images/006.jpg" alt="आशीर्वाद समारोह एवं प्रीतिभोज" />
+        </div>
+
+        <div class="reception-date-box">
+          <div class="fw-bold" style="font-size: 1.15rem; color: #F7E29C;">
+            मंगलवार, 26 जनवरी 2027
+          </div>
+          <div class="small mt-1" style="color: #F4EDE0;">
+            <i data-lucide="clock" style="width:14px;height:14px;" class="me-1"></i>सायं 6:15 बजे से आपके आगमन तक
           </div>
         </div>
+
+        <p class="mb-3" style="font-size: 0.96rem; color: #FCF9F2; line-height: 1.6;">
+          <i data-lucide="map-pin" style="width:16px;height:16px; color:#E8CE82;" class="me-1"></i>
+          <strong>विजय सूरीश्वर जी जैन मन्दिर</strong><br />
+          <span style="color: #DFD8C5;">मानपुरा भाकरी, पाली (राजस्थान)</span>
+        </p>
+
+        <a href="https://www.google.com/maps/search/?api=1&query=Vijay+Surishwar+Ji+Jain+Mandir+Manpura+Bhakri+Pali+Rajasthan"
+           target="_blank" rel="noopener noreferrer"
+           class="btn rounded-pill px-4 py-2 fw-semibold text-decoration-none"
+           style="background: linear-gradient(135deg, #E8CE82 0%, #C69E46 100%); color: #1B352A; border: 1px solid #FFF7E2; box-shadow: 0 8px 20px rgba(0,0,0,0.3);">
+          <i data-lucide="navigation" style="width:15px;height:15px;" class="me-1"></i>
+          समारोह स्थल का रास्ता देखें
+        </a>
       </div>
     </section>
 
@@ -957,7 +1021,7 @@
     <!-- 6. PARIVAR & SNEHIJAN (TABBED FAMILY DIRECTORY) -->
     <section class="px-3 py-3 reveal-up">
       <div class="text-center mb-3">
-        <div class="section-kicker">AVASTHI &amp; DAVE PARIVAR</div>
+        <div class="section-kicker">AVASTHI PARIVAR</div>
         <h2 class="section-title gold-shimmer">परिवार एवं स्नेहीजन</h2>
         <div class="gold-divider">
           <span class="line"></span><span class="diamond"></span><span class="line"></span>
@@ -968,9 +1032,6 @@
         <ul class="nav nav-pills justify-content-center gap-2 family-pills mb-3" id="familyTab" role="tablist">
           <li class="nav-item" role="presentation">
             <button class="nav-link active" id="tab-swagat" data-bs-toggle="pill" data-bs-target="#pane-swagat" type="button" role="tab">स्वागतकर्त्ता</button>
-          </li>
-          <li class="nav-item" role="presentation">
-            <button class="nav-link" id="tab-matul" data-bs-toggle="pill" data-bs-target="#pane-matul" type="button" role="tab">मातुल पक्ष</button>
           </li>
           <li class="nav-item" role="presentation">
             <button class="nav-link" id="tab-kul" data-bs-toggle="pill" data-bs-target="#pane-kul" type="button" role="tab">कुलस्तम्भ व स्नेहीजन</button>
@@ -991,26 +1052,18 @@
             </p>
           </div>
 
-          <div class="tab-pane fade" id="pane-matul" role="tabpanel">
-            <div class="mb-1"><strong style="color: var(--sage-deep);">मातुल पक्ष:</strong></div>
-            <p class="mb-2">
-              श्रीमती मनोरमादेवी - श्री अमृतलाल जी दवे, श्रीमती उर्मिला - श्री लक्ष्मीनारायण जी दवे (पूर्व वन एवं पर्यावरण मंत्री, खनन केबिनेट मंत्री, राज. सरकार), श्रीमती कुसुम - श्री उपेन्द्र जी दवे, श्रीमती वीणा - श्री कैलाश जी दवे, श्रीमती श्वेता - श्री राकेश जी दवे, श्रीमती सुमन - श्री भूपेन्द्र जी दवे, श्रीमती किरण - श्री जितेश जी दवे एवं समस्त दवे परिवार
-            </p>
-            <div class="mb-1"><strong style="color: var(--sage-deep);">विशेष अनुरोध:</strong></div>
-            <p class="mb-0">
-              श्रीमती मनीषा - श्री भरतजी भट्ट, श्रीमती रजनी - श्री दीपक ओझा, श्रीमती दिव्या - श्री अंकुर जी, श्रीमती मोनिका - श्री गौरव दवे, श्रीमती ज्योति - श्री अपूर्व जी, श्रीमती दीपिका - श्री विकास जी, श्रीमती हिमाद्रि - श्री विशाल जी दवे
-            </p>
-          </div>
-
           <div class="tab-pane fade" id="pane-kul" role="tabpanel">
             <div class="mb-2">
               <strong style="color: var(--sage-deep);">करबद्ध कुलस्तम्भ:</strong> श्री दाऊलाल, देवेन्द्र, प्रेमप्रकाश, यशवंत, कपिल, मुकेश, जय, अनुज, सौम्य, लक्ष्यवर्धन एवं समस्त अवस्थी परिवार
             </div>
             <div class="mb-2">
-              <strong style="color: var(--sage-deep);">विशेष आग्रह:</strong> श्रीमती रेखा - श्री महेन्द्रजी ओझा, श्रीमती कल्पना - श्री मनीष जी व्यास, श्रीमती नन्दा - श्री सूर्यप्रकाश जी व्यास, श्रीमती प्रतिभा - श्री आशीष जी शर्मा, श्रीमती नम्रता - श्री संजय जी दवे, श्रीमती वन्दना - श्री अक्षय जी शर्मा, श्रीमती कीर्ति - श्री रूपेश जी ओझा, श्रीमती निधि - श्री नितिन जी दवे
+              <strong style="color: var(--sage-deep);">विशेष आग्रह:</strong> श्रीमती रेखा - श्री महेन्द्रजी ओझा, श्रीमती कल्पना - श्री मनीष जी व्यास, श्रीमती नन्दा - श्री सूर्यप्रकाश जी व्यास, श्रीमती प्रतिभा - श्री आशीष जी शर्मा, श्रीमती वन्दना - श्री अक्षय जी शर्मा, श्रीमती कीर्ति - श्री रूपेश जी ओझा
             </div>
             <div class="mb-2">
-              <strong style="color: var(--sage-deep);">सौरभ श्रृंगार:</strong> श्रीमती पुष्पा - छोटालालजी त्रिवेदी, श्रीमती सरोज ब्रह्मदत्तजी दवे, श्रीमती चंचल - भगवतीप्रसादजी जोशी, श्रीमती करूणा - रामजीवनजी, श्रीमती रेणु - दिनेशजी श्रीमाली
+              <strong style="color: var(--sage-deep);">सौरभ श्रृंगार:</strong> श्रीमती पुष्पा - छोटालालजी त्रिवेदी, श्रीमती चंचल - भगवतीप्रसादजी जोशी, श्रीमती करूणा - रामजीवनजी, श्रीमती रेणु - दिनेशजी श्रीमाली
+            </div>
+            <div class="mb-2">
+              <strong style="color: var(--sage-deep);">विशेष अनुरोध:</strong> श्रीमती मनीषा - श्री भरतजी भट्ट, श्रीमती रजनी - श्री दीपक ओझा, श्रीमती दिव्या - श्री अंकुर जी, श्रीमती ज्योति - श्री अपूर्व जी, श्रीमती दीपिका - श्री विकास जी
             </div>
             <div class="mb-2">
               <strong style="color: var(--sage-deep);">जंवाई पक्ष:</strong> श्रीमती अरूणा - अभयशंकरजी शर्मा &nbsp;|&nbsp;
@@ -1065,11 +1118,25 @@
         <div class="small" style="color: var(--ink-muted);">25 जनवरी 2027 • पाली (राजस्थान)</div>
       </div>
       <img src="images/footer-floral.jpg" alt="कमल पुष्प सज्जा" class="pe-none" />
-      <div class="py-2 px-3 small" style="background-color: #1B362B; color: #EAE4D3;">
-        <div>Digital Invite by <strong>Neertara Studio</strong></div>
-        <a href="tel:+919950146931" class="text-decoration-none" style="color: #E8C97A;">
-          <i data-lucide="phone" style="width:13px;height:13px;" class="me-1"></i>92525 82603
-        </a>
+      <div class="py-4 px-3" style="background: linear-gradient(160deg, #1F3D31 0%, #12261E 100%); color: #EAE4D3; border-top: 2px solid #C69E46;">
+        <div class="text-uppercase mb-1" style="font-size: 0.7rem; letter-spacing: 0.22em; color: #E8CE82; opacity: 0.92;">
+          Digital Wedding Invite Crafted By
+        </div>
+        <div class="font-royal mb-3" style="font-size: 1.65rem; color: #FFF7E2; letter-spacing: 0.03em;">
+          Neertara Studio
+        </div>
+        <div class="d-flex flex-wrap justify-content-center gap-2">
+          <a href="https://www.instagram.com/rankawatsatish/" target="_blank" rel="noopener noreferrer"
+             class="btn btn-sm rounded-pill px-3 py-2 fw-semibold text-decoration-none"
+             style="background: rgba(232, 206, 130, 0.14); color: #FFF7E2; border: 1px solid rgba(232, 206, 130, 0.65); font-size: 0.84rem;">
+            <i data-lucide="instagram" style="width:15px;height:15px;" class="me-1"></i>@rankawatsatish
+          </a>
+          <a href="tel:+919252582603"
+             class="btn btn-sm rounded-pill px-4 py-2 fw-semibold text-decoration-none"
+             style="background: linear-gradient(135deg, #E8CE82 0%, #C69E46 100%); color: #1B352A; border: 1px solid #FFF7E2; font-size: 0.86rem;">
+            <i data-lucide="phone" style="width:15px;height:15px;" class="me-1"></i>+91 92525 82603
+          </a>
+        </div>
       </div>
     </footer>
 
@@ -1303,7 +1370,7 @@
         const icsContent = [
           "BEGIN:VCALENDAR",
           "VERSION:2.0",
-          "PRODID:-//Rankawat Studio//Wedding Invite//HI",
+          "PRODID:-//Neertara Studio//Wedding Invite//HI",
           "BEGIN:VEVENT",
           "DTSTART:20270125T034500Z",
           "DTEND:20270126T160000Z",
