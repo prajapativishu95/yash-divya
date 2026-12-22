@@ -506,14 +506,45 @@
       background-color: rgba(252, 249, 242, 0.9);
       border: 1px solid rgba(198, 158, 70, 0.48);
       border-radius: 9999px;
-      font-size: 0.84rem;
+      font-size: 0.8rem;
       font-weight: 600;
-      padding: 0.42rem 0.9rem;
+      padding: 0.38rem 0.78rem;
+      white-space: nowrap;
     }
     .family-pills .nav-link.active {
       background-color: var(--sage-deep);
       color: #FCF9F2;
       border-color: var(--gold);
+    }
+    .family-subblock {
+      background: rgba(255, 252, 246, 0.72);
+      border: 1px solid rgba(198, 158, 70, 0.28);
+      border-radius: 12px;
+      padding: 0.72rem 0.85rem;
+      margin-bottom: 0.65rem;
+    }
+    .family-subblock:last-child {
+      margin-bottom: 0;
+    }
+    .family-subhead {
+      color: var(--sage-deep);
+      font-weight: 700;
+      font-size: 0.84rem;
+      padding-bottom: 0.28rem;
+      margin-bottom: 0.38rem;
+      border-bottom: 1px dashed rgba(198, 158, 70, 0.42);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.35rem;
+    }
+    .family-list {
+      color: var(--ink-muted);
+      font-size: 0.82rem;
+      line-height: 1.72;
+    }
+    .family-list div {
+      padding: 0.06rem 0;
     }
 
     /* Floating Audio Control */
@@ -717,7 +748,7 @@
             <i data-lucide="calendar-plus" style="width:16px;height:16px;" class="me-1"></i>
             कैलेंडर में सेव करें
           </button>
-          <a href="https://wa.me/919460730140?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20%E0%A4%85%E0%A4%B5%E0%A4%B8%E0%A5%8D%E0%A4%A5%E0%A5%80%20%E0%A4%AA%E0%A4%B0%E0%A4%BF%E0%A4%B5%E0%A4%BE%E0%A4%B0!%20%E0%A4%AF%E0%A4%B6%20%E0%A4%B8%E0%A4%82%E0%A4%97%20%E0%A4%A6%E0%A4%BF%E0%A4%B5%E0%A5%8D%E0%A4%AF%E0%A4%BE%20%E0%A4%95%E0%A5%87%20%E0%A4%B6%E0%A5%81%E0%A4%AD%20%E0%A4%B5%E0%A4%BF%E0%A4%B5%E0%A4%BE%E0%A4%B9%20%E0%A4%95%E0%A5%80%20%E0%A4%B9%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A6%E0%A4%BF%E0%A4%95%20%E0%A4%AC%E0%A4%A7%E0%A4%BE%E0%A4%88%20%E0%A4%8F%E0%A4%B5%E0%A4%82%20%E0%A4%B6%E0%A5%81%E0%A4%AD%E0%A4%95%E0%A4%BE%E0%A4%AE%E0%A4%A8%E0%A4%BE%E0%A4%8F%E0%A4%82!"
+          <a href="https://wa.me/919461719073?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20%E0%A4%85%E0%A4%B5%E0%A4%B8%E0%A5%8D%E0%A4%A5%E0%A5%80%20%E0%A4%AA%E0%A4%B0%E0%A4%BF%E0%A4%B5%E0%A4%BE%E0%A4%B0!%20%E0%A4%AF%E0%A4%B6%20%E0%A4%B8%E0%A4%82%E0%A4%97%20%E0%A4%A6%E0%A4%BF%E0%A4%B5%E0%A5%8D%E0%A4%AF%E0%A4%BE%20%E0%A4%95%E0%A5%87%20%E0%A4%B6%E0%A5%81%E0%A4%AD%20%E0%A4%B5%E0%A4%BF%E0%A4%B5%E0%A4%BE%E0%A4%B9%20%E0%A4%95%E0%A5%80%20%E0%A4%B9%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A6%E0%A4%BF%E0%A4%95%20%E0%A4%AC%E0%A4%A7%E0%A4%BE%E0%A4%88%20%E0%A4%8F%E0%A4%B5%E0%A4%82%20%E0%A4%B6%E0%A5%81%E0%A4%AD%E0%A4%95%E0%A4%BE%E0%A4%AE%E0%A4%A8%E0%A4%BE%E0%A4%8F%E0%A4%82!"
              target="_blank" rel="noopener noreferrer" class="btn btn-sage-outline">
             <i data-lucide="message-circle" style="width:16px;height:16px;" class="me-1"></i>
             WhatsApp पर शुभकामनाएं भेजें
@@ -1022,7 +1053,7 @@
     <!-- 6. PARIVAR & SNEHIJAN (TABBED FAMILY DIRECTORY) -->
     <section class="px-3 py-3 reveal-up">
       <div class="text-center mb-3">
-        <div class="section-kicker">AVASTHI PARIVAR</div>
+        <div class="section-kicker">AWASTHI PARIVAR</div>
         <h2 class="section-title gold-shimmer">परिवार एवं स्नेहीजन</h2>
         <div class="gold-divider">
           <span class="line"></span><span class="diamond"></span><span class="line"></span>
@@ -1035,43 +1066,142 @@
             <button class="nav-link active" id="tab-swagat" data-bs-toggle="pill" data-bs-target="#pane-swagat" type="button" role="tab">स्वागतकर्त्ता</button>
           </li>
           <li class="nav-item" role="presentation">
+            <button class="nav-link" id="tab-matul" data-bs-toggle="pill" data-bs-target="#pane-matul" type="button" role="tab">मातुल पक्ष</button>
+          </li>
+          <li class="nav-item" role="presentation">
             <button class="nav-link" id="tab-kul" data-bs-toggle="pill" data-bs-target="#pane-kul" type="button" role="tab">कुलस्तम्भ व स्नेहीजन</button>
           </li>
         </ul>
 
-        <div class="tab-content small" style="color: var(--ink-muted); line-height: 1.7;">
+        <div class="tab-content text-center">
+          <!-- Tab 1: स्वागतकर्त्ता, प्रतीकांक्षी, विशेष प्रार्थी (Card 1) -->
           <div class="tab-pane fade show active" id="pane-swagat" role="tabpanel">
-            <div class="mb-2">
-              <strong style="color: var(--sage-deep);">प्रतीकांक्षी:</strong> श्रीमती प्रमिला – श्री सचिन जी अवस्थी
+            <div class="family-subblock">
+              <div class="family-subhead">प्रतीकांक्षी</div>
+              <div class="family-list fw-semibold" style="color: var(--ink);">
+                <div>श्रीमती प्रमिला - श्री सचिन जी अवस्थी</div>
+              </div>
             </div>
-            <div class="mb-2">
-              <strong style="color: var(--sage-deep);">विशेष प्रार्थी:</strong> श्रीमती पूर्वी – श्री तरुण जी व्यास
+
+            <div class="family-subblock">
+              <div class="family-subhead">विशेष प्रार्थी</div>
+              <div class="family-list fw-semibold" style="color: var(--ink);">
+                <div>श्रीमती पूर्वी - श्री तरुण जी व्यास</div>
+              </div>
             </div>
-            <div class="mb-1"><strong style="color: var(--sage-deep);">स्वागतकर्त्ता:</strong></div>
-            <p class="mb-0">
-              श्रीमती सुमित्राजी, श्रीमती सुधा - श्री दिनेश जी, श्रीमती कुसुम - श्री कमल जी, श्रीमती सविता - श्री ललित जी, श्री चन्द्रप्रकाश जी, श्रीमती भानुप्रिया - श्री राजेन्द्र कुमार, श्री लव जी, श्रीमती अनुष्का - श्री कौशिक जी, श्रीमती प्रेक्षा - श्री सौरभ जी, श्रीमती स्वाति - श्री ऋषि जी, श्रीमती यामिनी - श्री हार्दिक जी जोशी, पार्श्वी, आदित्य, दिव्या
-            </p>
+
+            <div class="family-subblock">
+              <div class="family-subhead">स्वागतकर्त्ता</div>
+              <div class="family-list">
+                <div>श्रीमती सुमित्राजी</div>
+                <div>श्रीमती सुधा - श्री दिनेश जी</div>
+                <div>श्रीमती कुसुम - श्री कमल जी</div>
+                <div>श्रीमती सविता - श्री ललित जी</div>
+                <div>श्री चन्द्रप्रकाश जी</div>
+                <div>श्रीमती भानुप्रिया - श्री राजेन्द्र कुमार</div>
+                <div>श्री लव जी</div>
+                <div>श्रीमती अनुष्का - श्री कौशिक जी</div>
+                <div>श्रीमती प्रेक्षा - श्री सौरभ जी</div>
+                <div>श्रीमती स्वाति - श्री ऋषि जी</div>
+                <div>श्रीमती यामिनी - श्री हार्दिक जी जोशी</div>
+                <div class="fw-semibold mt-1" style="color: var(--sage-deep);">पार्श्वी, आदित्य, दिव्या</div>
+              </div>
+            </div>
           </div>
 
+          <!-- Tab 2: मातुल पक्ष एवं विशेष अनुरोध (Card 2) -->
+          <div class="tab-pane fade" id="pane-matul" role="tabpanel">
+            <div class="family-subblock">
+              <div class="family-subhead">मातुल पक्ष</div>
+              <div class="family-list">
+                <div>श्रीमती मनोरमादेवी - श्री अमृतलाल जी दवे</div>
+                <div>
+                  श्रीमती उर्मिला - श्री लक्ष्मीनारायण जी दवे
+                  <div class="small" style="color: var(--ink-muted); font-size: 0.74rem; line-height: 1.4;">(पूर्व वन एवं पर्यावरण मंत्री, खनन केबिनेट मंत्री, राज. सरकार)</div>
+                </div>
+                <div>श्रीमती कुसुम - श्री उपेन्द्र जी दवे</div>
+                <div>श्रीमती वीणा - श्री कैलाश जी दवे</div>
+                <div>श्रीमती श्वेता - श्री राकेश जी दवे</div>
+                <div>श्रीमती सुमन - श्री भूपेन्द्र जी दवे</div>
+                <div>श्रीमती किरण - श्री जितेश जी दवे</div>
+                <div class="fw-semibold mt-1" style="color: var(--sage-deep);">एवं समस्त दवे परिवार</div>
+              </div>
+            </div>
+
+            <div class="family-subblock">
+              <div class="family-subhead">विशेष अनुरोध</div>
+              <div class="family-list">
+                <div>श्रीमती मनीषा - श्री भरतजी भट्ट</div>
+                <div>श्रीमती रजनी - श्री दीपक ओझा</div>
+                <div>श्रीमती दिव्या - श्री अंकुर जी</div>
+                <div>श्रीमती मोनिका - श्री गौरव दवे</div>
+                <div>श्रीमती ज्योति - श्री अपूर्व जी</div>
+                <div>श्रीमती दीपिका - श्री विकास जी</div>
+                <div>श्रीमती हिमाद्रि - श्री विशाल जी दवे</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 3: करबद्ध कुलस्तम्भ, विशेष आग्रह, सौरभ श्रृंगार, जंवाई पक्ष, समधी प्रवर, मीठी मनुहार (Card 3) -->
           <div class="tab-pane fade" id="pane-kul" role="tabpanel">
-            <div class="mb-2">
-              <strong style="color: var(--sage-deep);">करबद्ध कुलस्तम्भ:</strong> श्री दाऊलाल, देवेन्द्र, प्रेमप्रकाश, यशवंत, कपिल, मुकेश, जय, अनुज, सौम्य, लक्ष्यवर्धन एवं समस्त अवस्थी परिवार
+            <div class="family-subblock">
+              <div class="family-subhead">करबद्ध कुलस्तम्भ</div>
+              <div class="family-list">
+                <div>श्री दाऊलाल, देवेन्द्र, प्रेमप्रकाश, यशवंत, कपिल, मुकेश, जय</div>
+                <div>अनुज, सौम्य, लक्ष्यवर्धन <span class="fw-semibold" style="color: var(--sage-deep);">एवं समस्त अवस्थी परिवार</span></div>
+              </div>
             </div>
-            <div class="mb-2">
-              <strong style="color: var(--sage-deep);">विशेष आग्रह:</strong> श्रीमती रेखा - श्री महेन्द्रजी ओझा, श्रीमती कल्पना - श्री मनीष जी व्यास, श्रीमती नन्दा - श्री सूर्यप्रकाश जी व्यास, श्रीमती प्रतिभा - श्री आशीष जी शर्मा, श्रीमती वन्दना - श्री अक्षय जी शर्मा, श्रीमती कीर्ति - श्री रूपेश जी ओझा
+
+            <div class="family-subblock">
+              <div class="family-subhead">विशेष आग्रह</div>
+              <div class="family-list">
+                <div>श्रीमती रेखा - श्री महेन्द्रजी ओझा</div>
+                <div>श्रीमती कल्पना - श्री मनीष जी व्यास</div>
+                <div>श्रीमती नन्दा - श्री सूर्यप्रकाश जी व्यास</div>
+                <div>श्रीमती प्रतिभा - श्री आशीष जी शर्मा</div>
+                <div>श्रीमती नम्रता - श्री संजय जी दवे</div>
+                <div>श्रीमती वन्दना - श्री अक्षय जी शर्मा</div>
+                <div>श्रीमती कीर्ति - श्री रूपेश जी ओझा</div>
+                <div>श्रीमती निधि - श्री नितिन जी दवे</div>
+              </div>
             </div>
-            <div class="mb-2">
-              <strong style="color: var(--sage-deep);">सौरभ श्रृंगार:</strong> श्रीमती पुष्पा - छोटालालजी त्रिवेदी, श्रीमती चंचल - भगवतीप्रसादजी जोशी, श्रीमती करूणा - रामजीवनजी, श्रीमती रेणु - दिनेशजी श्रीमाली
+
+            <div class="family-subblock">
+              <div class="family-subhead">सौरभ श्रृंगार</div>
+              <div class="family-list">
+                <div>श्रीमती पुष्पा - छोटालालजी त्रिवेदी</div>
+                <div>श्रीमती सरोज ब्रह्मदत्तजी दवे</div>
+                <div>श्रीमती चंचल - भगवतीप्रसादजी जोशी</div>
+                <div>श्रीमती करूणा - रामजीवनजी</div>
+                <div>श्रीमती रेणु - दिनेशजी श्रीमाली</div>
+              </div>
             </div>
-            <div class="mb-2">
-              <strong style="color: var(--sage-deep);">विशेष अनुरोध:</strong> श्रीमती मनीषा - श्री भरतजी भट्ट, श्रीमती रजनी - श्री दीपक ओझा, श्रीमती दिव्या - श्री अंकुर जी, श्रीमती ज्योति - श्री अपूर्व जी, श्रीमती दीपिका - श्री विकास जी
+
+            <div class="row g-2 mb-2">
+              <div class="col-12 col-sm-6">
+                <div class="family-subblock h-100 mb-0">
+                  <div class="family-subhead">जंवाई पक्ष</div>
+                  <div class="family-list">
+                    <div>श्रीमती अरूणा - अभयशंकरजी शर्मा</div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-12 col-sm-6">
+                <div class="family-subblock h-100 mb-0">
+                  <div class="family-subhead">समधी प्रवर</div>
+                  <div class="family-list">
+                    <div>श्रीमती किरण - श्री मदनलालजी व्यास</div>
+                  </div>
+                </div>
+              </div>
             </div>
-            <div class="mb-2">
-              <strong style="color: var(--sage-deep);">जंवाई पक्ष:</strong> श्रीमती अरूणा - अभयशंकरजी शर्मा &nbsp;|&nbsp;
-              <strong style="color: var(--sage-deep);">समधी प्रवर:</strong> श्रीमती किरण - श्री मदनलालजी व्यास
-            </div>
-            <div class="mb-0">
-              <strong style="color: var(--sage-deep);">मिठी मनुहार:</strong> नमन, रणंजय, कौटिल्य, जानवी, हेमांश, मिवान, नविका, धीरेन, कवीर, पाविका, दुष्यन्त, प्रथम, रूद्रांश
+
+            <div class="family-subblock">
+              <div class="family-subhead">मीठी मनुहार</div>
+              <div class="family-list">
+                <div>नमन, रणंजय, कौटिल्य, जानवी, हेमांश, मिवान, नविका</div>
+                <div>धीरेन, कवीर, पाविका, दुष्यन्त, प्रथम, रूद्रांश</div>
+              </div>
             </div>
           </div>
         </div>
@@ -1083,8 +1213,8 @@
         <div class="text-center">
           <div class="small fw-semibold mb-2" style="color: var(--sage-deep);">संपर्क सूत्र (निमंत्रक: प्रमिला सचिन अवस्थी)</div>
           <div class="d-flex flex-wrap justify-content-center gap-2">
-            <a href="tel:+919460730140" class="btn btn-sage btn-sm">
-              <i data-lucide="phone" style="width:14px;height:14px;" class="me-1"></i>9460730140
+            <a href="tel:+919461719073" class="btn btn-sage btn-sm">
+              <i data-lucide="phone" style="width:14px;height:14px;" class="me-1"></i>9461719073
             </a>
             <a href="tel:+917727987300" class="btn btn-sage-outline btn-sm">
               <i data-lucide="phone" style="width:14px;height:14px;" class="me-1"></i>7727987300
